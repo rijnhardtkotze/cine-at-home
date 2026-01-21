@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Ambient mode with Tailwind CSS</title>
+    <meta charset="UTF-8" />
+    <script defer src="https://cdn.jsdelivr.net/npm/@mux/mux-player"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body>
+    <div class="relative flex items-center justify-center">
+      <canvas width="320" height="180" class="w-full absolute"></canvas>
+      <mux-player
+        id="video"
+        class="w-full aspect-video p-5"
+        stream-type="on-demand"
+        playback-id="DS00Spx1CV902MCtPj5WknGlR102V5HFkDe"
+      ></mux-player>
+    </div>
+    <footer class="m-5 text-slate-700">
+      <p>Mux Player ambience example using HTML canvas + Tailwind CSS</p>
+      <p>
+        Made with
+        <a class="text-blue-600 underline" href="https://mux.com" title="Mux"
+          >Mux</a
+        >
+      </p>
+    </footer>
+    <script src="src/index.js"></script>
+  </body>
+</html>
